@@ -1,6 +1,7 @@
 Bienvenue dans le wiki du projet RaspberryCars !
 
 Le repository de mon travail personnel de l’année 2019-2020 au Lycée Ermesinde.
+http://wollef.org/fr/raspberry-cars-rc-2-0/
 
 Pour ce projet, je vais étendre mon travail personnel de l’année dernière, avec de nouvelles technologies pour le rendre plus performant et avancé.
 
